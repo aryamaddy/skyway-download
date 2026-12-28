@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a1329">
+  <meta name="description" content="Download Skyway for Windows. Type or speak in Hindi and English to open apps, switch windows and search the web. No GitHub account needed.">
+  <title>Skyway — Voice control for Windows</title>
+  <link rel="icon" href="skyway.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body id="top">
+<main>
+<section class="hero" aria-labelledby="title">
+  <header>
+    <a class="brand" href="#top"><img src="skyway.svg" width="34" height="34" alt="">Skyway</a>
+    <nav aria-label="Main"><a href="#install">How to install</a><a href="#help">FAQ</a><a class="nav-dl" href="https://github.com/aryamaddy/skyway-download/releases/download/v0.9.19-skyway.1/SkywaySetup.exe">Download <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><path d="M10 3v12m-5-5 5 5 5-5M3 17.5h14"/></svg></a></nav>
+  </header>
+  <div class="intro">
+    <h1 id="title">Your PC, <em>by voice.</em></h1>
+    <p>Open apps, switch windows and search the web.<br>Just ask Skyway in Hindi or English.</p>
+    <a class="download" href="https://github.com/aryamaddy/skyway-download/releases/download/v0.9.19-skyway.1/SkywaySetup.exe"><svg viewBox="0 0 20 20" width="19" height="19" aria-hidden="true"><path fill="currentColor" stroke="none" d="M0 0h9.25v9.25H0zm10.75 0H20v9.25h-9.25zM0 10.75h9.25V20H0zm10.75 0H20V20h-9.25z"/></svg>Download for Windows</a>
+    <div class="meta">Windows 10 / 11 · x64 <span>·</span> 970 MB <span>·</span> Preview 1</div>
+  </div>
+  <div class="preview" role="group" aria-label="Interactive voice bar preview. Uses no microphone.">
+    <div class="bar"><img src="skyway.svg" width="36" height="36" alt=""><span id="phrase" aria-live="polite">Chrome kholo</span><div id="wave" aria-hidden="true"></div>
+    <button id="play" type="button" aria-label="Play command preview" title="Play command preview"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0zM5.5 10v1a6.5 6.5 0 0 0 13 0v-1M12 17.5V21m-3 0h6"/></svg></button></div>
+    <div class="demo-row"><button type="button" id="next"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><path d="M17 8A7 7 0 1 0 16 14M17 3v5h-5"/></svg>Try another command</button><span>Demo only · Mic off</span></div>
+  </div>
+</section>
+<div class="lower">
+<section id="install" aria-labelledby="install-heading">
+  <div class="kicker">Getting started</div>
+  <h2 id="install-heading">From download to first command</h2>
+  <ol class="steps">
+    <li><h3>Run SkywaySetup.exe</h3><p>Open the downloaded file on a Windows x64 PC. The installer adds Skyway to your Start menu. No GitHub account needed.</p></li>
+    <li><h3>Choose your AI</h3><p>Choose local AI and download Qwen, or sign in with your own ChatGPT account. The installer includes both Whisper speech models.</p></li>
+    <li><h3>Speak or type</h3><p>Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Space</kbd>. Click the mic and wait for Listening. Try “Open Downloads”. Press <kbd>Esc</kbd> to stop.</p></li>
+  </ol>
+</section>
+<section id="help" aria-labelledby="help-heading">
+  <div><div class="kicker">FAQ</div><h2 id="help-heading">Before you install</h2></div>
+  <div class="answers">
+    <details><summary>What does the download include?</summary><p>One Windows x64 installer with the Skyway desktop app, English and Hindi shortcuts, and Whisper Base and Small. Allow about 3 GB of free space for the download and installation. The optional local AI model needs extra space.</p></details>
+    <details><summary>Why might Windows show a warning?</summary><p>This preview installer is unsigned. Windows may show “Unknown publisher”. Check the download against its <a href="https://github.com/aryamaddy/skyway-download/releases/download/v0.9.19-skyway.1/SHA256SUMS.txt">SHA-256 checksum</a>. If you are unsure about the file, cancel installation.</p></details>
+    <details><summary>When does Skyway use my screen?</summary><p>AI tasks can use screenshots of your desktop. When you enable Live, changed screenshots go to ChatGPT. For local screen assistance choose the on-device model. Web searches still send your search terms to the website.</p></details>
+    <details><summary>How reliable is voice control?</summary><p>Voice control is experimental. Hindi, English and mixed phrases can take several seconds or be misheard. Watch each action. Stop with Esc, or type your command if speech is unclear.</p></details>
+    <details><summary>How do I remove Skyway?</summary><p>Quit Skyway from the system tray. In Windows Settings, open Apps, find Skyway and choose Uninstall. Local preferences and separately downloaded models may remain.</p></details>
+  </div>
+</section>
+<footer><a class="brand" href="#top"><img src="skyway.svg" width="25" height="25" alt="">Skyway</a><span>Independent Windows app based on <a href="https://github.com/saadkamal/opensky">Opensky</a>.</span><a href="https://github.com/aryamaddy/skyway-download/releases/tag/v0.9.19-skyway.1">Release notes ↗</a></footer>
+</div>
+</main>
+</body>
+</html>
+
